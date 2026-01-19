@@ -1,0 +1,21 @@
+<form #studentForm="ngForm" (ngSubmit)="onStudentAdd()">
+    <div class="form-group">
+        <label for="fname">Fname</label>
+        <input required ngModel name="fname" type="text" class="form-control" id="fname">
+    </div>
+    <div class="form-group">
+        <label for="lname">Lname</label>
+        <input required ngModel name="lname" type="text" class="form-control" id="lname">
+    </div>
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input required ngModel name="email" type="text" class="form-control" id="email">
+    </div>
+    <div class="form-group">
+        <label for="contact">Contact</label>
+        <input required ngModel name="contact" type="text" class="form-control" id="contact">
+    </div>
+
+    <button *ngIf="!isInEditMode" mat-raised-button color="primary" class="btn btn-block">Add Student</button>
+    <button (click)="onUpdate()" *ngIf="isInEditMode" mat-raised-button color="accent" class="btn btn-block">Update Student</button>
+</form>

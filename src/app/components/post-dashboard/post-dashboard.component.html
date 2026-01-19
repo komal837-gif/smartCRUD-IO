@@ -1,0 +1,10 @@
+<div class="row">
+    <div class="col-md-6 offset-md-4">
+        <app-post-form (emitUpdatedObj)="getUpdatedObj($event)" [editObj]="editPost" (emitNewPost)="getPost($event)"></app-post-form>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-4 my-4" *ngFor="let posts of postArr;trackby:trackById">
+        <app-post-card [postObj]="posts" (emitRemoveId)="getRemoveId($event)" (emitEditObj)="getEditObj($event)"></app-post-card>
+    </div>
+</div>

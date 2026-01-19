@@ -1,0 +1,25 @@
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>sr.no.</th>
+            <th>name</th>
+            <th>price</th>
+            <th>Qty</th>
+            <th>Total</th>
+            <th>Edit</th>
+            <th>Remove</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let product of prod; trackby:trackById; let i = index">
+            <td>{{i + 1}}</td>
+            <td>{{product.name}}</td>
+            <td>{{product.price}}</td>
+            <td>{{product.qty}}</td>
+            <td>{{product.price * product.qty}}</td>
+            <td><button (click)="onEdit(product)" mat-mini-fab color="primary"><mat-icon>edit</mat-icon></button></td>
+            <td><button (click)="onRemove(product)" mat-mini-fab color="warn"><mat-icon>delete</mat-icon></button></td>
+        </tr>
+    </tbody>
+</table>

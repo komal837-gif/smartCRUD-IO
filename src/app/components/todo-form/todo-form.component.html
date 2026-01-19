@@ -1,0 +1,8 @@
+<form #todoForm="ngForm" (ngSubmit)="onTodoAdd()">
+    <div class="form-group">
+        <label for="todoItem">TodoItem</label>
+        <input required ngModel name="todoItem" type="text" class="form-control">
+    </div>
+    <button *ngIf="!isInEditMode" mat-raised-button color="primary" class="btn btn-block">Add Todo</button>
+    <button (click)="onUpdate()" *ngIf="isInEditMode" mat-raised-button color="accent" class="btn btn-block">Update Todo</button>
+</form>

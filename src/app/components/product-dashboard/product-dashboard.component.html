@@ -1,0 +1,8 @@
+<div class="row">
+    <div class="col-md-5">
+        <app-product-form (emitUpdatedObj)="getUpdatedObj($event)" [editProd]="editObj" (emitNewProduct)="getNewProd($event)"></app-product-form>
+    </div>
+    <div class="col-md-7">
+        <app-product-table (emitEditObj)="getEditObj($event)" (emitRemoveId)="getRemoveId($event)" [prod]="productsArr"></app-product-table>
+    </div>
+</div>
